@@ -384,4 +384,17 @@ export const APPS: Project[] = [
     native: false,
     tags: ["Aggregator", "DeFi", "Earn"],
   },
+  {
+    type: "project",
+    name: "Fateon",
+    blurb:
+      "Fateon is a token launchpad native to RISE. Launch a token for free on a bonding curve, trade it from the first block, and watch it rise to Icarus when the curve sells out. A share of every trading fee buys back and burns $FATE.",
+    logo: "/projects/fateon/logo.png",
+    banner: "/projects/fateon/banner.png",
+    status: "live",
+    website: "https://fateon.fun/",
+    x: "https://x.com/Fateondotfun",
+    native: true,
+    tags: ["DeFi", "DEX"],
+  },
 ];
