@@ -44,7 +44,7 @@ export const GAMES: Project[] = [
     type: "gaming",
     name: "Type Race",
     blurb:
-      "Challenge yourself in this fast-paced typing game built on RSIE. Experience blockchain-integrated typing challenges that test your speed and accuracy!",
+      "Challenge yourself in this fast-paced typing game built on RISE. Experience blockchain-integrated typing challenges that test your speed and accuracy!",
     logo: "/projects/rice-race/logo.png",
     banner: "/projects/rice-race/banner.png",
     status: "live",
